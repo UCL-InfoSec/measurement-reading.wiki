@@ -16,8 +16,8 @@ Please select a paper from this pool or make a suggestion. We would be happy if 
 TBA
 
 ## (Optional) Meta-reading on how to read research papers
-+ _How to read a paper._ S. Keshav. 2007. SIGCOMM Comput. Commun. Rev. 37, 3 (July 2007), 83-84. ([link](http://ccr.sigcomm.org/online/files/p83-keshavA.pdf)).
-+ _Reading a Computer Science Research Paper._ Philip W.L. Fong. 2009. SIGCSE Bull. 41, 2 (June 2009), 138-140. ([link](http://www2.cs.uregina.ca/~pwlfong/CS499/reading-paper.pdf)).
++ [How to read a paper](http://ccr.sigcomm.org/online/files/p83-keshavA.pdf). S. Keshav. 2007. SIGCOMM Comput. Commun. Rev. 37, 3 (July 2007), 83-84.
++ [Reading a Computer Science Research Paper](http://www2.cs.uregina.ca/~pwlfong/CS499/reading-paper.pdf). Philip W.L. Fong. 2009. SIGCSE Bull. 41, 2 (June 2009), 138-140.
 
 
 ## Previous Meetings
