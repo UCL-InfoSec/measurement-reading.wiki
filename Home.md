@@ -23,5 +23,5 @@ TBA
 ## Previous meetings
 | Date | Time | Location | Paper | Presenter | Misc |
 |:------:|:------:|:------:|:------:|:------:|:------:|
-| Tuesday 1 February | 10:30-11:00 | MPEB 6.12a | Tripwire paper | Jeremiah Onaolapo |  |
-| Tuesday 1 February | 11:00-11:30 | MPEB 6.12a | Mirai botnet paper | Enrico Mariconti |  |
+| Tuesday 1 February | 10:30-11:00 | MPEB 6.12a | [Tripwire: Inferring Internet Site Compromise](https://www.sysnet.ucsd.edu/~jdeblasio/papers/tripwire-imc17.pdf) | Jeremiah Onaolapo |  |
+| Tuesday 1 February | 11:00-11:30 | MPEB 6.12a | [Understanding the Mirai Botnet](https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-antonakakis.pdf) | Enrico Mariconti | [Slides](https://www.usenix.org/sites/default/files/conference/protected-files/usenixsecurity17_slides_ma_zane.pdf) |
