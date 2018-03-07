@@ -11,9 +11,8 @@ We spend about 30 minutes per paper. 15 to 20 minutes are allotted to the main p
 
 
 ##  Paper pool 
-Please select a paper from this pool or make a suggestion. We would be happy if you could volunteer as a speaker as well.
+If you would like to suggest or request a paper to present, please refer to our local document (pinned to the UCL InfoSec Slack channel named #measurement).
 
-TBA
 
 ## (Optional) How to read research papers
 + [How to read a paper](http://ccr.sigcomm.org/online/files/p83-keshavA.pdf). S. Keshav. 2007. SIGCOMM Comput. Commun. Rev. 37, 3 (July 2007), 83-84.
