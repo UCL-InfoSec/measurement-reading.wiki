@@ -1,4 +1,4 @@
-Welcome to the UCL Measurement Reading Group. We meet regularly to discuss measurement papers.
+Welcome to the UCL Measurement Reading Group. We meet fortnightly to discuss papers on Internet measurement (see the [IMC](https://www.ucl.ac.uk/maps/malet-place-engineering-building) Call for Papers for a more detailed description of relevant topics).
 
 ## Meeting agenda
 We spend about 30 minutes per paper. 15 to 20 minutes are allotted to the main presentation, while the remaining time is spent on questions and answers or discussions. Slides are preferred but not mandatory. Usually you will find additional resources for the papers such as slides and videos on the conference website; feel free to reuse those during the meeting. 
