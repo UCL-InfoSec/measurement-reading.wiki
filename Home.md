@@ -6,12 +6,13 @@ We spend about 30 minutes per paper. 15 to 20 minutes are allotted to the main p
 ## Upcoming meetings
 | Date | Time | Location | Paper | Presenter | Misc |
 |:------:|:------:|:------:|:------:|:------:|:------:|
-| Tuesday 13 March | 10:30-11:00 | MPEB 6.12a | [Millions of Targets Under Attack: a Macroscopic Characterization of the DoS Ecosystem](https://christian-rossow.de/publications/underattack-imc2017.pdf) | Adrian Bermudez Villalva |  |
-| Tuesday 13 March | 11:00-11:30 | MPEB 6.12a | [Data breaches, phishing, or malware? Understanding the risks of stolen credentials](https://people.eecs.berkeley.edu/~frankli/papers/google_account_compromise.pdf) | Ingolf Becker |  |
+| 20th March 2018 | 11:00-11:30 | MPEB 6.12a | [Decentralization in Bitcoin and Ethereum Networks](https://arxiv.org/pdf/1801.03998) | Haaroon Yousaf |  |
+| 3rd April 2018 | 11:00-11:30 | MPEB 6.12a | [Plasma: Scalable Autonomous Smart Contracts](https://ethresear.ch/t/minimal-viable-plasma/426) | Thomas Sibut-Pinote |  |
+| 16th April 2018 | 11:00-11:30 | MPEB 6.12a | [P2P Mixing and Unlinkable Bitcoin Transactions](https://pdfs.semanticscholar.org/02fd/71524e15de535d5e7aa6f79743352cac3992.pdf ) | George Kappos |  |
 
 
 ##  Paper pool 
-If you would like to suggest or request a paper to present, please refer to our local document (pinned to the UCL InfoSec Slack channel named `#measurement`).
+If you would like to suggest or request a paper to present, please refer to our local document (pinned to the UCL InfoSec Slack channel named `#blockchainers`).
 
 
 ## (Optional) How to read research papers
@@ -22,5 +23,4 @@ If you would like to suggest or request a paper to present, please refer to our 
 ## Previous meetings
 | Date | Time | Location | Paper | Presenter | Misc |
 |:------:|:------:|:------:|:------:|:------:|:------:|
-| Tuesday 1 February | 10:30-11:00 | MPEB 6.12a | [Tripwire: Inferring Internet Site Compromise](https://www.sysnet.ucsd.edu/~jdeblasio/papers/tripwire-imc17.pdf) | Jeremiah Onaolapo |  |
-| Tuesday 1 February | 11:00-11:30 | MPEB 6.12a | [Understanding the Mirai Botnet](https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-antonakakis.pdf) | Enrico Mariconti | [Slides](https://www.usenix.org/sites/default/files/conference/protected-files/usenixsecurity17_slides_ma_zane.pdf) |
+| 20th Feburary | 10:30-11:00 | MPEB 6.12a | [Sprites and State Channels: Payment Networks that Go Faster than Lightning](hhttps://arxiv.org/abs/1702.05812) | Patrick McCorry |  |
