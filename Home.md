@@ -6,8 +6,8 @@ We spend about 30 minutes per paper. 15 to 20 minutes are allotted to the main p
 ## Upcoming meetings
 | Date | Time | Location | Paper | Presenter | Misc |
 |:------:|:------:|:------:|:------:|:------:|:------:|
-| Tuesday 13 March | 10:30-11:00 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [Millions of Targets Under Attack: a Macroscopic Characterization of the DoS Ecosystem](https://christian-rossow.de/publications/underattack-imc2017.pdf) | Adrian Bermudez Villalva |  |
-| Tuesday 13 March | 11:00-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [Data breaches, phishing, or malware? Understanding the risks of stolen credentials](https://people.eecs.berkeley.edu/~frankli/papers/google_account_compromise.pdf) | Ingolf Becker |  |
+| Tuesday 27 March | 10:30-11:00 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [Millions of Targets Under Attack: a Macroscopic Characterization of the DoS Ecosystem](https://christian-rossow.de/publications/underattack-imc2017.pdf) | Adrian Bermudez Villalva |  |
+| Tuesday 27 March | 11:00-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [Data breaches, phishing, or malware? Understanding the risks of stolen credentials](https://people.eecs.berkeley.edu/~frankli/papers/google_account_compromise.pdf) | Ingolf Becker |  |
 
 
 ##  Paper pool 
