@@ -11,7 +11,7 @@ We spend about 30 minutes per paper. 15 to 20 minutes are allotted to the main p
 
 
 ##  Paper pool 
-If you would like to suggest or request a paper to present, please refer to our local document (pinned to the UCL InfoSec Slack channel named `#measurement`).
+If you would like to suggest or request a paper to present, please refer to our local document (in the UCL InfoSec Slack channel named `#measurement`).
 
 
 ## (Optional) How to read research papers
