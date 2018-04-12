@@ -6,10 +6,10 @@ We spend about 60 minutes per paper. 30 to 40 minutes are allotted to the main p
 ## Upcoming meetings
 | Date | Time | Location | Paper | Presenter | Misc |
 |:------:|:------:|:------:|:------:|:------:|:------:|
-| 10th April 2018 | 10:30-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [Data breaches, phishing, or malware? Understanding the risks of stolen credentials](https://people.eecs.berkeley.edu/~frankli/papers/google_account_compromise.pdf) | Ingolf Becker |  |
+| 8th May 2018 | 10:30-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [A Large-scale Analysis of Content Modification by Open HTTP Proxies](https://www3.cs.stonybrook.edu/~mikepo/papers/proxyscan.ndss18.pdf) | TBA |  |
 
 
-##  Paper pool 
+## Paper pool 
 If you would like to suggest or request a paper to present, please refer to our local document (in the UCL InfoSec Slack channel named `#measurement`).
 
 
@@ -21,6 +21,7 @@ If you would like to suggest or request a paper to present, please refer to our 
 ## Previous meetings
 | Date | Time | Location | Paper | Presenter | Misc |
 |:------:|:------:|:------:|:------:|:------:|:------:|
+| 10th April 2018 | 10:30-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [Data breaches, phishing, or malware? Understanding the risks of stolen credentials](https://people.eecs.berkeley.edu/~frankli/papers/google_account_compromise.pdf) | Ingolf Becker |  |
 | 27th March 2018 | 10:30-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [Millions of Targets Under Attack: a Macroscopic Characterization of the DoS Ecosystem](https://christian-rossow.de/publications/underattack-imc2017.pdf) | Adrian Bermudez Villalva |  |
 | 1st February 2018 | 11:00-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [Understanding the Mirai Botnet](https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-antonakakis.pdf) | Enrico Mariconti | [Slides](https://www.usenix.org/sites/default/files/conference/protected-files/usenixsecurity17_slides_ma_zane.pdf) |
 | 1st February 2018 | 10:30-11:00 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [Tripwire: Inferring Internet Site Compromise](https://www.sysnet.ucsd.edu/~jdeblasio/papers/tripwire-imc17.pdf) | Jeremiah Onaolapo |  |
