@@ -6,7 +6,7 @@ We spend about 60 minutes per paper. 30 to 40 minutes are allotted to the main p
 ## Upcoming meetings
 | Date | Time | Location | Paper | Presenter | Misc |
 |:------:|:------:|:------:|:------:|:------:|:------:|
-| 8th May 2018 | 10:30-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [A Large-scale Analysis of Content Modification by Open HTTP Proxies](https://www3.cs.stonybrook.edu/~mikepo/papers/proxyscan.ndss18.pdf) | TBA |  |
+| 8th May 2018 | 10:30-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [A Large-scale Analysis of Content Modification by Open HTTP Proxies](https://www3.cs.stonybrook.edu/~mikepo/papers/proxyscan.ndss18.pdf) | Jonathan Spring |  |
 
 
 ## Paper pool 
